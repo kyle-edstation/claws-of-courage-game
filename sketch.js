@@ -1626,7 +1626,7 @@ function drawMenu() {
   text('Press T for Tutorial', width / 2, height / 2 + 160);
   
   // Boss Fight button
-  fill(255, 100, 100);
+  fill(200, 50, 50);
   stroke(200);
   strokeWeight(2);
   rect(width / 2 - 150, height / 2 + 200, 300, 50);
